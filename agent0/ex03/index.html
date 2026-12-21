@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Newsroom — Front Page</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .editions-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+        .edition-label {
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: #888;
+            margin-bottom: 0.5rem;
+        }
+        @media (max-width: 768px) {
+            .editions-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <p class="publication-label">AI-Generated Press</p>
+            <h1 class="publication-name">The Newsroom</h1>
+            <p class="publication-tagline">Powered by prompts. Written by you.</p>
+        </div>
+    </header>
+
+    <div class="editions-grid">
+
+        <article class="article-card">
+            <div class="article-meta">
+                <span class="article-section">Breaking News</span>
+                <span class="article-date" id="article-date-serious"></span>
+            </div>
+            <p class="edition-label">Serious Edition</p>
+            <div class="article-body">
+                            <p>**Title:** *Late‑Night Hades Victory: When a Screech Saves the Day*</p>
+            <br>
+            <p>---</p>
+            <br>
+            <p>**Intro:**</p>
+            <p>After three weeks of endless retries, a bleary‑eyed 2 AM grind finally paid off. I stared down Hades’ final boss, got one‑shot four times in a row, and then—by sheer stubbornness and a sudden flash of pattern‑reading—pulled off the win that made my whole apartment hear me scream.</p>
+            <br>
+            <p>---</p>
+            <br>
+            <p>**The Grind:**</p>
+            <p>Three weeks, a dozen sleepless nights, and a growing mountain of “you died because you mashed buttons” memes. Hades is a relentless loop of dodge, strike, and repeat, and by the time I hit the last encounter I was more “button‑mash machine” than gamer. My health bar flickered like a dying neon sign, and the boss’s combo felt like a cheat code designed to punish late‑night players.</p>
+            <br>
+            <p>**The Tilt Factor:**</p>
+            <p>At 2 AM, the room was a dim blur of posters and a half‑empty energy drink. My fingers were twitchy, my mind a haze of frustration, and every time the boss unleashed its signature sweep I felt the familiar sting of a one‑shot death. Four straight kills later, I was practically vibrating with rage. I could have thrown the controller, but the only thing louder than my blood pressure was the ticking clock on my laptop.</p>
+            <br>
+            <p>**The Breakthrough:**</p>
+            <p>On the fifth try, something clicked. Instead of spamming attacks, I forced myself to actually watch the boss’s animation. The telegraph was there— a quick flash, a subtle shift in the weapon’s glow. I timed a dodge, landed a perfect counter, and the whole pattern fell into place. The final blow landed, the screen lit up with victory, and I let out a scream that could’ve woken the whole building.</p>
+            <br>
+            <p>**Roommate’s Reaction:**</p>
+            <p>My roommate burst in, eyes wide, clutching a pillow like a shield. “Dude, are you okay? You sound like you just saw a ghost,” they said, half‑concerned, half‑amused. Their bewildered entrance turned my triumphant moment into a shared, slightly absurd memory—proof that sometimes the loudest victory isn’t the one on screen, but the one echoing through the hallway.</p>
+            </div>
+        </article>
+
+        <article class="article-card">
+            <div class="article-meta">
+                <span class="article-section">Satirical Section</span>
+                <span class="article-date" id="article-date-satirical"></span>
+            </div>
+            <p class="edition-label">Satirical Edition</p>
+            <div class="article-body">
+                            <p>**Local Gamer Overcomes Hades Boss After Prolonged Standoff**</p>
+            <br>
+            <p>A resident of an unnamed apartment complex reported a three‑week series of failed attempts to defeat the final antagonist in the video game *Hades*. The decisive encounter occurred at approximately 02:00 local time, after the subject experienced a series of rapid defeats. The incident concluded with the subject successfully executing the required pattern and emitting an audible vocalization that prompted a response from a cohabitant.</p>
+            <br>
+            <p>The confrontation began with the subject engaging the final boss under conditions described as “tilted,” resulting in four consecutive lethal strikes. Each strike was recorded as a single‑hit defeat, consistent with the boss’s known damage output. The subject’s response during these attempts was characterized by rapid button presses, a tactic later identified as ineffective.</p>
+            <br>
+            <p>On the fifth iteration, the subject altered strategy by observing and replicating the boss’s attack pattern rather than continuing indiscriminate input. This adjustment aligned with established gameplay theory and resulted in the successful termination of the boss’s health pool. The subject’s reaction was a vocal exclamation, which was subsequently documented by a third party.</p>
+            <br>
+            <p>The roommate, awakened by the disturbance, entered the premises to inquire about the subject’s well‑being. The interaction was recorded as a routine domestic check, concluding with the roommate’s statement: “I just wanted to make sure you weren’t having a heart attack.”</p>
+            </div>
+        </article>
+
+    </div>
+
+    <footer class="site-footer">
+        <p>Agentic 0x0 &mdash; Hello, World! &mdash; Discovery Piscine AI</p>
+    </footer>
+
+    <script>
+        const opts = { weekday: "long", year: "numeric", month: "long", day: "numeric" };
+        const dateStr = new Date().toLocaleDateString("en-GB", opts);
+        document.getElementById("article-date-serious").textContent   = dateStr;
+        document.getElementById("article-date-satirical").textContent = dateStr;
+    </script>
+
+</body>
+</html>
