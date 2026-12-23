@@ -1,3 +1,5 @@
+# My Reporter
+
 ## Identity
 - Name: Mohammad Atieh
 - Specialty: Tech and software security
@@ -26,7 +28,7 @@ Why one is better:
 Prompt B is better because the answer includes my name, my subject and my newspaper.
 This happened because my prompt told the AI who to be and how to write.
 
-##Title Prompts
+## Title Prompts
 
 My event:
 On 24 September 2026, I graduated from Al-Zaytoonah University of Jordan with a degree in Software Engineering. I completed 133 credit hours. I studied software security and SQL. Now I am learning to write prompts at 42 Amman.
