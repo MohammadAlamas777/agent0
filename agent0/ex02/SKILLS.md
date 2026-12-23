@@ -1,4 +1,4 @@
-\# My Reporter
+﻿\# My Reporter
 
 
 
@@ -130,12 +130,13 @@ Write a punchy title and a 3-sentence introduction for this article.
 The tone and style must match my journalist persona. Do not invent any facts.
 
 Result in index.html:
-Graduation Milestone: From Al‑Zaytoonah’s Software Security Labs to Prompt‑Crafting at 42 Amman
+Graduation Day: Mohammad Atieh Caps 133 Credits with a Software Engineering Degree
 
-On 24 September 2026, Mohammad Atieh walked across the stage at Al‑Zaytoonah University of Jordan, closing 133 credit hours with a Software Engineering degree that put a spotlight on software security and SQL. The newly minted graduate is already channeling that expertise into a fresh challenge—learning to write prompts at the innovative 42 Amman coding school. As he bridges formal engineering training with the emerging art of prompt engineering, the local tech scene watches a promising talent take the next step.
+On 24 September 2026, I walked across the stage at Al‑Zaytoonah University of Jordan, officially completing a 133‑credit Software Engineering program that deep‑dove into software security and SQL. The ceremony marked the end of a rigorous academic journey and the start of a new chapter: mastering prompt engineering at 42 Amman. As I transition from campus labs to the frontier of AI interaction, I’m eager to see how these skills will reshape the tech scene back home.
 
 What surprised me:
 With code, I had to set the model and the key myself. The answer went straight into a web page instead of a chat.
 
 System prompt vs user prompt:
 The system prompt tells the AI who it is, and the user prompt tells it what to do now.
+
