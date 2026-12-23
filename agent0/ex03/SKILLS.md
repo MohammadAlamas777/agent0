@@ -77,7 +77,7 @@ With code, I had to set the model and the key myself. The answer went straight i
 System prompt vs user prompt:
 The system prompt tells the AI who it is, and the user prompt tells it what to do now.
 
-##Full Article Prompt
+## Full Article Prompt
 
 Serious prompt:
 Write a serious article about this event:
