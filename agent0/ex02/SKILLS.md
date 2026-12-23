@@ -77,6 +77,7 @@ The tone and style must match my journalist persona. Do not invent any facts.
 Result in index.html:
 Graduation Milestone: From Al‑Zaytoonah’s Software Security Labs to Prompt‑Crafting at 42 Amman
 On 24 September 2026, Mohammad Atieh walked across the stage at Al‑Zaytoonah University of Jordan, closing 133 credit hours with a Software Engineering degree that put a spotlight on software security and SQL. The newly minted graduate is already channeling that expertise into a fresh challenge—learning to write prompts at the innovative 42 Amman coding school. As he bridges formal engineering training with the emerging art of prompt engineering, the local tech scene watches a promising talent take the next step.
+
 What surprised me:
 With code, I had to set the model and the key myself. The answer went straight into a web page instead of a chat.
 
