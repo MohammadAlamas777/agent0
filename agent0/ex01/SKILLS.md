@@ -1,3 +1,5 @@
+# My Reporter
+
 ## Identity
 - Name: Mohammad Atieh
 - Specialty: Tech and software security
@@ -54,6 +56,5 @@ The specific date gives it the feel of a milestone and suits a personal profile.
 It adds a security angle that fits my beat, though the article would need to deliver on it.
 
 I'd go with **number 2**: it's short, direct and curious. It works best if the piece includes a quote from Mo about his next step.
-
 What I would change:
 I would ask for titles shorter than 8 words. I would also tell the AI that the readers are university students.
