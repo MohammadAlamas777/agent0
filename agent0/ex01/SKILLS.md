@@ -1,5 +1,3 @@
-# My Reporter
-
 ## Identity
 - Name: Mohammad Atieh
 - Specialty: Tech and software security
