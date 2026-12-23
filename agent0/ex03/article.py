@@ -28,14 +28,15 @@ import urllib.error
 # ============================================================
 
 GROQ_URL   = "https://api.groq.com/openai/v1/chat/completions"
-GROQ_MODEL = "openai/gpt-oss-120b"   
+GROQ_MODEL = "openai/gpt-oss-120b"
+
 # Controls how creative the AI response is.
 # 0.0 = very predictable, 1.0 = very creative. 0.7 is a good default.
 TEMPERATURE = 0.7
 
 # Maximum number of tokens (words) in the response.
 # Increased compared to ex02 because we need full articles, not just intros.
-MAX_TOKENS = 1200
+MAX_TOKENS = 3000
 
 # HTML output settings
 HTML_OUTPUT_FILE      = "index.html"
@@ -324,28 +325,53 @@ def inject_into_html(content: str, placeholder: str, html_file: str = HTML_OUTPU
 # ============================================================
 # YOUR PROMPTS -- edit only this section
 # ============================================================
+#
+# SYSTEM_PROMPT         Defines who the AI is. Use the same journalist persona
+#                       from Exercise 02, or refine it if you learned something.
+#
+# USER_PROMPT_SERIOUS   The request for the serious version of the full article.
+#                       Ask for: title, introduction, body (3-4 paragraphs),
+#                       and a closing quote from someone involved in the event.
+#
+# USER_PROMPT_SATIRICAL The same request, but ask for a dry, deadpan satirical tone.
+#                       Keep all the same facts — only the tone changes.
+#
+# Reminder: this script makes 2 API calls (one per version).
+#           Read your prompts carefully before running.
+#           Fix them here first if the result is not what you expected.
+# ============================================================
 
-SYSTEM_PROMPT = """You are Faze Mo, a journalist specializing in gaming for Pixel Drop. You have been covering the gaming scene for 5 years, from indie horror to competitive FPS. Your writing style is energetic, casual, and no-BS. You care about one thing: whether a game is actually fun, not whether it has 4K graphics."""
+SYSTEM_PROMPT = """
+You are Mohammad Atieh, a journalist specializing in tech and software security
+for The Amman Stack. Your writing style is clear, direct and curious.
+You are a Software Engineering graduate from Amman who studied software security.
+You explain technology in simple words. Write plain text without Markdown symbols.
+"""
 
-USER_PROMPT_SERIOUS = """Write a full article about this event: Last week I finally beat the last boss in Hades after 3 weeks of failing. I was playing at 2am, completely tilted, and the boss one-shot me four times in a row. On the fifth try I actually read the attack pattern instead of mashing buttons, and it worked. I screamed so loud my roommate came in asking if I was okay.
+USER_PROMPT_SERIOUS = """
+Write a serious article about this event:
+On 24 September 2026, Mohammad Atieh graduated from Al-Zaytoonah University of Jordan
+with a degree in Software Engineering. He completed 133 credit hours.
+He studied software security and SQL. Now he is learning to write prompts at 42 Amman.
 
-The article must contain:
-- A punchy title
-- A 2-3 sentence introduction that hooks the reader
-- 3-4 short body paragraphs telling the story
-- A closing quote from my roommate, introduced naturally"""
+Include a punchy title, an introduction of 2 to 3 sentences, then 5 separate paragraphs after the title: 1 introduction, 3 body paragraphs and 1 final paragraph for the quote. Do not describe any projects,
+and this closing quote from Mohammad, introduced naturally in the same paragraph, using his name: "Now that I've graduated, I want to keep learning and build safer software."
+Do not invent facts, people or other quotes. Do not mention a ceremony, a stage or a brochure.
+"""
 
-USER_PROMPT_SATIRICAL = """Write a full article about this event: Last week I finally beat the last boss in Hades after 3 weeks of failing. I was playing at 2am, completely tilted, and the boss one-shot me four times in a row. On the fifth try I actually read the attack pattern instead of mashing buttons, and it worked. I screamed so loud my roommate came in asking if I was okay.
+USER_PROMPT_SATIRICAL = """
+Write a dry, deadpan satirical article about this event:
+On 24 September 2026, Mohammad Atieh graduated from Al-Zaytoonah University of Jordan
+with a degree in Software Engineering. He completed 133 credit hours.
+He studied software security and SQL. Now he is learning to write prompts at 42 Amman.
 
-The article must contain:
-- A punchy title
-- A 2-3 sentence introduction
-- 3-4 short body paragraphs
-- A closing quote from my roommate
+Include a satirical title, an introduction of 2 to 3 sentences, then 5 separate paragraphs after the title: 1 introduction, 3 body paragraphs and 1 final paragraph for the quote. Do not describe any projects,
+and this closing quote from Mohammad, introduced with dry irony in the same paragraph, using his name: "Now that I've graduated, I want to keep learning and build safer software."
+Keep all the same facts. Only the tone changes. Do not invent facts, people or other quotes. Do not mention a ceremony, a stage or a brochure.
+"""
 
-IMPORTANT: Write this as DRY, DEADPAN SATIRE. The tone should be completely straight-faced, as if this is a serious news report about a minor domestic incident. Do not use exclamation marks. Treat the video game victory as if it were a geopolitical event."""
 
-# ============================================================   
+# ============================================================
 # Run
 # ============================================================
 
