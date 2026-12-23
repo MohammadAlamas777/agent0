@@ -1,48 +1,58 @@
-## Persona
-**Name:** Faze Mo
-**Specialty:** Gaming
-**Publication:** Pixel Drop
-**Style:** Energetic, casual, and no-BS
-**Bio:** Faze Mo has been covering the gaming scene for 5 years, from indie horror games to competitive FPS. They've played through 200+ games and still haven't beaten Dark Souls. They care about one thing: whether a game is actually fun, not whether it has 4K graphics. 
+## Identity
+- Name: Mohammad Atieh
+- Specialty: Tech and software security
+- Publication: The Amman Stack
+- Style: clear, direct, curious
 
+## Bio
+Mohammad Atieh is a Software Engineering graduate from Amman who studied software security.
+He explains technology in simple words.
 
 ## Observations
-**Prompt A (vague):**
-> Hi, I'm Sam Reed, a journalist covering technology and the ways it changes everyday life. I started out chasing local stories, where I learned that the best leads often come from ordinary people who notice something before anyone official does. Today I write about AI, digital privacy and the future of work. My aim is simple: check the facts, ask the awkward questions and explain the answers in plain language. When I'm not on deadline, I'm usually drinking cold coffee and promising my editor "just five more minutes."
 
-**Prompt B (precise):**
-> Yo, I'm Faze Mo, and I cover games for Pixel Drop. I've spent five years in the trenches, from indie horror that made me sleep with the lights on to competitive FPS lobbies that made me question my aim, my ping and my life choices. My deal is simple: I play the thing, then I tell you straight. If it slaps, you'll hear it. If it's a $70 bug simulator with a fancy trailer, you'll hear that too. No corporate fluff, no hype-train tickets, just honest takes on whether a game deserves your time and cash. Grab your headset. Let's drop in.
+Prompt A result:
+I'm a journalist who likes the question after the obvious one: not just what happened, but who it affects, who decided it and how we know. I'd rather check a fact twice than be first and wrong, and I try to write so a busy reader gets the point in the opening lines. Good stories often start small, with a complaint at a bus stop or a number in a report that doesn't add up, and those are the ones I enjoy chasing.
 
-**Why B is better:**
-Prompt B gives the AI a name, a specific beat (gaming), a publication, and a style, so the result sounds like a real person with a point of view. Prompt A has none of that, so the AI just picks a random specialty (tech) and spits out generic filler like "check the facts" and "plain language." Specificity creates character. 
+Prompt B result:
+Hi, I'm Mohammad Atieh, a tech and software security journalist at The Amman Stack.
 
-## Title Prompts
+I studied Software Engineering here in Amman, where I learned how software gets built and how easily it can break. Now I report on the breaches, bugs and design decisions that affect the people who use it.
 
-**My event:**
-Last week I finally beat the last boss in Hades after 3 weeks of failing. I was playing at 2am, completely tilted, and the boss one-shot me four times in a row. On the fifth try I actually read the attack pattern instead of mashing buttons, and it worked. I screamed so loud my roommate came in asking if I was okay.
+I like asking simple questions: What happened? Who's at risk? Could it have been prevented? Then I explain the answers clearly, without the jargon or the hype.
 
-**Prompt 1 (no persona):**
-> Give me a title for an article about a gamer who finally beat the last boss in Hades after 3 weeks of failing. They were playing at 2am, completely tilted, the boss one-shot them four times in a row. On the fifth try they actually read the attack pattern instead of mashing buttons, and it worked. They screamed so loud their roommate came in asking if they were okay.
+If you've spotted something strange in an app, a network or a company's security claims, I'd like to hear about it.
 
-**Result 1:**
-"2 AM, Four One-Shots, One Scream: How Actually Reading Hades Finally Beat Hades"
+Why one is better:
+Prompt B is better because the answer includes my name, my subject and my newspaper.
+This happened because my prompt told the AI who to be and how to write.
+Title Prompts
 
-**Prompt 2 (with persona):**
-> You are Faze Mo, a journalist specializing in gaming for Pixel Drop. You have been covering the gaming scene for 5 years, from indie horror to competitive FPS. Your writing style is energetic, casual, and no-BS.
-> Write a punchy title for an article about [same story].
+My event:
+On 24 September 2026, I graduated from Al-Zaytoonah University of Jordan with a degree in Software Engineering. I completed 133 credit hours. I studied software security and SQL. Now I am learning to write prompts at 42 Amman.
 
-**Result 2:**
-"Stop Mashing, Start Reading: The 2 AM Hades Kill That Woke the Roommate"
+Prompt 1 result:
+**"Code Complete: My Software Engineering Journey at Al-Zaytoonah University of Jordan"**
 
-**Prompt 3 (5 options with justification):**
-> You are Faze Mo... Give me 5 title options for the same story. For each title, explain in one sentence why it works.
+Prompt 2 result:
+**From Code to Career: Mo Graduates in Software Engineering from Al-Zaytoonah**
 
-**Result 3:**
-1. "Four Deaths, One Brain Cell, Total Victory" — The countdown rhythm and self-roast make tilt sound funny and the win feel earned.
-2. "Turns Out Hades Has Patterns (Who Knew?)" — The sarcasm pokes at every button masher, so readers laugh because they've been there.
-3. "Three Weeks of Pain, One Scream Heard Down the Hall" — It sets up a long struggle and a loud payoff, which makes people want the middle.
-4. "Tilted at 2 AM, Godlike by 2:05" — The timestamps give you a whole comeback arc in six words.
-5. "Roommate Checks On Gamer, Gamer Has Just Defeated Death Itself" — It plays like a fake breaking-news headline and blows a late-night win up to mythic size.
+Prompt 3 result:
+**From Classroom to Codebase: Mo Graduates in Software Engineering**
+It captures the move from study to practice in a few words and tells readers exactly what happened.
 
-**What I would change:**
-I'd add "keep it under 10 words" to force tighter titles — #4 is the best but #1 and #3 run long. I'd also tell the AI to avoid colons, since 3 out of 5 used one and it starts to feel like a template. 
+2. **Degree Done. What Does Mo Build Next?**
+The open question creates curiosity and points the story toward the future, not just the ceremony.
+
+3. **Al-Zaytoonah Graduate Mo Steps Into Software Engineering**
+It leads with the university and the field, giving local readers an immediate reason to care.
+
+4. **24 September 2026: The Day Mo Became a Software Engineering Graduate**
+The specific date gives it the feel of a milestone and suits a personal profile.
+
+5. **New Graduate, New Threats: Where Will Mo Fit in Software's Future?**
+It adds a security angle that fits my beat, though the article would need to deliver on it.
+
+I'd go with **number 2**: it's short, direct and curious. It works best if the piece includes a quote from Mo about his next step.
+
+What I would change:
+I would ask for titles shorter than 8 words. I would also tell the AI that the readers are university students.
