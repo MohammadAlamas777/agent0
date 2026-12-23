@@ -35,24 +35,24 @@ Prompt 1 result:
 **"Code Complete: My Software Engineering Journey at Al-Zaytoonah University of Jordan"**
 
 Prompt 2 result:
-**From Code to Career: Mo Graduates in Software Engineering from Al-Zaytoonah**
+**From Code to Career: Mohammad Atieh Graduates in Software Engineering from Al-Zaytoonah**
 
 Prompt 3 result:
-**From Classroom to Codebase: Mo Graduates in Software Engineering**
+1. **From Classroom to Codebase: Mohammad Atieh Graduates in Software Engineering**
 It captures the move from study to practice in a few words and tells readers exactly what happened.
 
-2. **Degree Done. What Does Mo Build Next?**
+2. **Degree Done. What Does Mohammad Atieh Build Next?**
 The open question creates curiosity and points the story toward the future, not just the ceremony.
 
-3. **Al-Zaytoonah Graduate Mo Steps Into Software Engineering**
+3. **Al-Zaytoonah Graduate Mohammad Atieh Steps Into Software Engineering**
 It leads with the university and the field, giving local readers an immediate reason to care.
 
-4. **24 September 2026: The Day Mo Became a Software Engineering Graduate**
+4. **24 September 2026: The Day Mohammad Atieh Became a Software Engineering Graduate**
 The specific date gives it the feel of a milestone and suits a personal profile.
 
-5. **New Graduate, New Threats: Where Will Mo Fit in Software's Future?**
+5. **New Graduate, New Threats: Where Will Mohammad Atieh Fit in Software's Future?**
 It adds a security angle that fits my beat, though the article would need to deliver on it.
 
-I'd go with **number 2**: it's short, direct and curious. It works best if the piece includes a quote from Mo about his next step.
+I'd go with **number 2**: it's short, direct and curious. It works best if the piece includes a quote from Mohammad Atieh about his next step.
 What I would change:
 I would ask for titles shorter than 8 words. I would also tell the AI that the readers are university students.
