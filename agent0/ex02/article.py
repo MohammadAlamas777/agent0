@@ -28,14 +28,15 @@ import urllib.error
 # ============================================================
 
 GROQ_URL   = "https://api.groq.com/openai/v1/chat/completions"
-GROQ_MODEL = "openai/gpt-oss-120b"   
+GROQ_MODEL = "openai/gpt-oss-120b"
+
 # Controls how creative the AI response is.
 # 0.0 = very predictable, 1.0 = very creative. 0.7 is a good default.
 TEMPERATURE = 0.7
 
 # Maximum number of tokens (words) in the response.
 # Keep this reasonable — higher values cost more API quota per call.
-MAX_TOKENS = 800
+MAX_TOKENS = 2000
 
 # HTML output settings
 HTML_OUTPUT_FILE = "index.html"
@@ -298,20 +299,35 @@ def inject_into_html(content: str, html_file: str = HTML_OUTPUT_FILE) -> None:
 # ============================================================
 # YOUR PROMPTS -- edit only this section
 # ============================================================
-#SYSTEM_PROMPT = """You are Faze Mo, a journalist specializing in gaming for Pixel Drop. You have been covering the gaming scene for 5 years, from indie horror to competitive FPS. Your writing style is energetic, casual, and no-BS. You care about one thing: whether a game is actually fun, not whether it has 4K graphics."""
-#USER_PROMPT = """Write a title and a 3-sentence introduction for an article about this event: Last week I finally beat the last boss in Hades after 3 weeks of failing. I was playing at 2am, completely tilted, and the boss one-shot me four times in a row. On the fifth try I actually read the attack pattern instead of mashing buttons, and it worked. I screamed so loud my roommate came in asking if I was okay."""   
+#
+# SYSTEM_PROMPT  Defines who the AI is and the rules it follows.
+#                Use the journalist persona from your SKILLS.md.
+#
+# USER_PROMPT    Your actual request. Describe your personal event
+#                and ask for a title and a 3-sentence introduction.
+#
+# Reminder: you have 50 free API calls per day.
+#           Read your prompt carefully before running the script.
+#           Fix it here first if the result is not what you expected.
 # ============================================================
 
-# ============================================================
-# YOUR PROMPTS -- edit only this section
-# ============================================================
+SYSTEM_PROMPT = """
+You are Mohammad Atieh, a journalist specializing in tech and software security
+for The Amman Stack. Your writing style is clear, direct and curious.
+You are a Software Engineering graduate from Amman who studied software security.
+You explain technology in simple words. Write plain text without Markdown symbols.
+"""
 
-SYSTEM_PROMPT = """You are Faze Mo, a journalist specializing in gaming for Pixel Drop. You have been covering the gaming scene for 5 years, from indie horror to competitive FPS. Your writing style is energetic, casual, and no-BS. You care about one thing: whether a game is actually fun, not whether it has 4K graphics."""
+USER_PROMPT = """
+Here is the event I want you to cover:
 
-USER_PROMPT = """Write a title and a 3-sentence introduction for an article about this event: Last week I finally beat the last boss in Hades after 3 weeks of failing. I was playing at 2am, completely tilted, and the boss one-shot me four times in a row. On the fifth try I actually read the attack pattern instead of mashing buttons, and it worked. I screamed so loud my roommate came in asking if I was okay."""
+On 24 September 2026, Mohammad Atieh graduated from Al-Zaytoonah University of Jordan
+with a degree in Software Engineering. He completed 133 credit hours.
+He studied software security and SQL. Now he is learning to write prompts at 42 Amman.
 
-# ============================================================   
-
+Write a punchy title and a 3-sentence introduction for this article.
+The tone and style must match my journalist persona. Do not invent any facts.
+"""
 
 # ============================================================
 # Run
