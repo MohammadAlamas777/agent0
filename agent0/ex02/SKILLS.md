@@ -1,69 +1,84 @@
-# SKILLS.md
+## Identity
+- Name: Mohammad Atieh
+- Specialty: Tech and software security
+- Publication: The Amman Stack
+- Style: clear, direct, curious
 
-## Persona
-
-**Name:** Faze Mo
-**Specialty:** Gaming
-**Publication:** Pixel Drop
-**Style:** Energetic, casual, and no-BS
-**Bio:** Faze Mo has been covering the gaming scene for 5 years, from indie horror games to competitive FPS. They've played through 200+ games and still haven't beaten Dark Souls. They care about one thing: whether a game is actually fun, not whether it has 4K graphics.
+## Bio
+Mohammad Atieh is a Software Engineering graduate from Amman who studied software security.
+He explains technology in simple words.
 
 ## Observations
 
-**Prompt A (vague):**
-> Hi, I'm Sam Reed, a journalist covering technology and the ways it changes everyday life. I started out chasing local stories, where I learned that the best leads often come from ordinary people who notice something before anyone official does. Today I write about AI, digital privacy and the future of work. My aim is simple: check the facts, ask the awkward questions and explain the answers in plain language. When I'm not on deadline, I'm usually drinking cold coffee and promising my editor "just five more minutes."
+Prompt A result:
+I'm a journalist who likes the question after the obvious one: not just what happened, but who it affects, who decided it and how we know. I'd rather check a fact twice than be first and wrong, and I try to write so a busy reader gets the point in the opening lines. Good stories often start small, with a complaint at a bus stop or a number in a report that doesn't add up, and those are the ones I enjoy chasing.
 
-**Prompt B (precise):**
-> Yo, I'm Faze Mo, and I cover games for Pixel Drop. I've spent five years in the trenches, from indie horror that made me sleep with the lights on to competitive FPS lobbies that made me question my aim, my ping and my life choices. My deal is simple: I play the thing, then I tell you straight. If it slaps, you'll hear it. If it's a $70 bug simulator with a fancy trailer, you'll hear that too. No corporate fluff, no hype-train tickets, just honest takes on whether a game deserves your time and cash. Grab your headset. Let's drop in.
+Prompt B result:
+Hi, I'm Mohammad Atieh, a tech and software security journalist at The Amman Stack.
 
-**Why B is better:**
-Prompt B gives the AI a name, a specific beat (gaming), a publication, and a style, so the result sounds like a real person with a point of view. Prompt A has none of that, so the AI just picks a random specialty (tech) and spits out generic filler like "check the facts" and "plain language." Specificity creates character.
+I studied Software Engineering here in Amman, where I learned how software gets built and how easily it can break. Now I report on the breaches, bugs and design decisions that affect the people who use it.
+
+I like asking simple questions: What happened? Who's at risk? Could it have been prevented? Then I explain the answers clearly, without the jargon or the hype.
+
+If you've spotted something strange in an app, a network or a company's security claims, I'd like to hear about it.
+
+Why one is better:
+Prompt B is better because the answer includes my name, my subject and my newspaper.
+This happened because my prompt told the AI who to be and how to write.
+
 
 ## Title Prompts
 
-**My event:**
-Last week I finally beat the last boss in Hades after 3 weeks of failing. I was playing at 2am, completely tilted, and the boss one-shot me four times in a row. On the fifth try I actually read the attack pattern instead of mashing buttons, and it worked. I screamed so loud my roommate came in asking if I was okay.
+My event:
+On 24 September 2026, I graduated from Al-Zaytoonah University of Jordan with a degree in Software Engineering. I completed 133 credit hours. I studied software security and SQL. Now I am learning to write prompts at 42 Amman.
 
-**Prompt 1 (no persona):**
-> Give me a title for an article about a gamer who finally beat the last boss in Hades after 3 weeks of failing...
+Prompt 1 result:
+**"Code Complete: My Software Engineering Journey at Al-Zaytoonah University of Jordan"**
 
-**Result 1:**
-"2 AM, Four One-Shots, One Scream: How Actually Reading Hades Finally Beat Hades"
+Prompt 2 result:
+**From Code to Career: Mo Graduates in Software Engineering from Al-Zaytoonah**
 
-**Prompt 2 (with persona):**
-> You are Faze Mo... Write a punchy title...
+Prompt 3 result:
+**From Classroom to Codebase: Mo Graduates in Software Engineering**
+It captures the move from study to practice in a few words and tells readers exactly what happened.
 
-**Result 2:**
-"Stop Mashing, Start Reading: The 2 AM Hades Kill That Woke the Roommate"
+2. **Degree Done. What Does Mo Build Next?**
+The open question creates curiosity and points the story toward the future, not just the ceremony.
 
-**Prompt 3 (5 options with justification):**
-> You are Faze Mo... Give me 5 title options...
+3. **Al-Zaytoonah Graduate Mo Steps Into Software Engineering**
+It leads with the university and the field, giving local readers an immediate reason to care.
 
-**Result 3:**
-1. "Four Deaths, One Brain Cell, Total Victory"
-2. "Turns Out Hades Has Patterns (Who Knew?)"
-3. "Three Weeks of Pain, One Scream Heard Down the Hall"
-4. "Tilted at 2 AM, Godlike by 2:05"
-5. "Roommate Checks On Gamer, Gamer Has Just Defeated Death Itself"
+4. **24 September 2026: The Day Mo Became a Software Engineering Graduate**
+The specific date gives it the feel of a milestone and suits a personal profile.
 
-**What I would change:**
-I'd add "keep it under 10 words" to force tighter titles. I'd also tell the AI to avoid colons, since 3 out of 5 used one and it starts to feel like a template.
+5. **New Graduate, New Threats: Where Will Mo Fit in Software's Future?**
+It adds a security angle that fits my beat, though the article would need to deliver on it.
+
+I'd go with **number 2**: it's short, direct and curious. It works best if the piece includes a quote from Mo about his next step.
+What I would change:
+I would ask for titles shorter than 8 words. I would also tell the AI that the readers are university students.
+
 
 ## API Prompts
 
-**System Prompt:**
-You are Faze Mo, a journalist specializing in gaming for Pixel Drop. You have been covering the gaming scene for 5 years, from indie horror to competitive FPS. Your writing style is energetic, casual, and no-BS. You care about one thing: whether a game is actually fun, not whether it has 4K graphics.
+You are Mohammad Atieh, a journalist specializing in tech and software security
+for The Amman Stack. Your writing style is clear, direct and curious.
+You are a Software Engineering graduate from Amman who studied software security.
+You explain technology in simple words. Write plain text without Markdown symbols.
 
-**User Prompt:**
-Write a title and a 3-sentence introduction for an article about this event: Last week I finally beat the last boss in Hades after 3 weeks of failing. I was playing at 2am, completely tilted, and the boss one-shot me four times in a row. On the fifth try I actually read the attack pattern instead of mashing buttons, and it worked. I screamed so loud my roommate came in asking if I was okay.
+User prompt:
+Here is the event I want you to cover:
+On 24 September 2026, Mohammad Atieh graduated from Al-Zaytoonah University of Jordan
+with a degree in Software Engineering. He completed 133 credit hours.
+He studied software security and SQL. Now he is learning to write prompts at 42 Amman.
+Write a punchy title and a 3-sentence introduction for this article.
+The tone and style must match my journalist persona. Do not invent any facts.
 
-**Result in index.html:**
-Title: Late-Night Hades Victory: How I Finally Outsmarted the Final Boss (and Scared My Roommate)
+Result in index.html:
+Graduation Milestone: From Al‑Zaytoonah’s Software Security Labs to Prompt‑Crafting at 42 Amman
+On 24 September 2026, Mohammad Atieh walked across the stage at Al‑Zaytoonah University of Jordan, closing 133 credit hours with a Software Engineering degree that put a spotlight on software security and SQL. The newly minted graduate is already channeling that expertise into a fresh challenge—learning to write prompts at the innovative 42 Amman coding school. As he bridges formal engineering training with the emerging art of prompt engineering, the local tech scene watches a promising talent take the next step.
+What surprised me:
+With code, I had to set the model and the key myself. The answer went straight into a web page instead of a chat.
 
-After three weeks of endless retries and a growing caffeine addiction, I finally stared down Hades' final boss at 2 a.m. and survived the fourth one-shot barrage by actually watching the attack pattern instead of flailing like a maniac. On the fifth go-round I nailed the timing, the boss crumbled, and my victory scream was loud enough to make my roommate pop his head in, half-concerned, half-impressed. Turns out the sweetest wins are the ones that make your neighbors think you're having a heart attack.
-
-**What surprised me about code vs. browser:**
-In the browser I can tweak and retry instantly with zero cost. With code, I have to get the prompt right before running because each run uses an API call — and I actually wasted one when the model name was outdated.
-
-**Difference between SYSTEM_PROMPT and USER_PROMPT:**
-The system prompt tells the AI who it is (identity, style, beat). The user prompt tells it what to do right now (the specific task and story). 
+System prompt vs user prompt:
+The system prompt tells the AI who it is, and the user prompt tells it what to do now.
