@@ -7,8 +7,9 @@
 - Style: clear, direct, curious
 
 ## Bio
-Mohammad Atieh is a Software Engineering graduate from Amman who studied software security.
-He explains technology in simple words.
+Mohammad Atieh is a Software Engineering graduate from Al-Zaytoonah University of Jordan who studied software security.
+He covers software bugs, security risks and the people they affect.
+He explains technology in simple words for readers with no technical background.
 
 ## Observations
 Prompt A result:
